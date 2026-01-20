@@ -17,7 +17,6 @@ This website was deployed on free hosting (InfinityFree) and managed end-to-end 
 
 ## Tech Stack
 - WordPress
-- PHP
 - MySQL
 - HTML, CSS, JavaScript
 - WooCommerce
